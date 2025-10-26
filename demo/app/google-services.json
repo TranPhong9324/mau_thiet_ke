@@ -1,0 +1,69 @@
+{
+  "project_info": {
+    "project_number": "255359979066",
+    "firebase_url": "https://fir-btnhom-default-rtdb.firebaseio.com",
+    "project_id": "fir-btnhom",
+    "storage_bucket": "fir-btnhom.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255359979066:android:9d8701140597d8ed90af03",
+        "android_client_info": {
+          "package_name": "com.example.btnhom"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "255359979066-qlo8628k1vqr1a1uggplt0rh1gr02po5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfuZokhRiNT4hs8A9rT2h-1yHf5hvMPYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "255359979066-qlo8628k1vqr1a1uggplt0rh1gr02po5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255359979066:android:f0b4e20364eb566b90af03",
+        "android_client_info": {
+          "package_name": "com.example.demo_btnhom"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "255359979066-qlo8628k1vqr1a1uggplt0rh1gr02po5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfuZokhRiNT4hs8A9rT2h-1yHf5hvMPYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "255359979066-qlo8628k1vqr1a1uggplt0rh1gr02po5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

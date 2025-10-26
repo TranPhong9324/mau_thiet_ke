@@ -1,0 +1,156 @@
+package com.example.btnhom.Model;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+
+public class ItemModel implements Serializable {
+    private String title;
+    private String address;
+    private String description;
+    private String duration;
+    private String timeTour;
+    private String dateTour;
+    private int price;
+    private int bed;
+    private String distance;
+    private double score;
+    private ArrayList<String> pic;
+    private double latitude;
+    private double longitude;
+    private String tourGuideName; // Thêm thuộc tính tourGuideName
+    private String tourGuidePhone; // Thêm thuộc tính tourGuidePhone
+    private String tourGuidePic;
+
+    public String getTourGuidePic() {
+        return tourGuidePic;
+    }
+
+    public void setTourGuidePic(String tourGuidePic) {
+        this.tourGuidePic = tourGuidePic;
+    }
+
+    public ItemModel() {
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public ArrayList<String> getPic() {
+        return pic;
+    }
+
+    public void setPic(ArrayList<String> pic) {
+        this.pic = pic;
+    }
+
+    public double getScore() {
+        return score;
+    }
+
+    public void setScore(double score) {
+        this.score = score;
+    }
+
+    public String getDistance() {
+        return distance;
+    }
+
+    public void setDistance(String distance) {
+        this.distance = distance;
+    }
+
+    public int getBed() {
+        return bed;
+    }
+
+    public void setBed(int bed) {
+        this.bed = bed;
+    }
+
+    public int getPrice() {
+        return price;
+    }
+
+    public void setPrice(int price) {
+        this.price = price;
+    }
+
+    public String getDateTour() {
+        return dateTour;
+    }
+
+    public void setDateTour(String dateTour) {
+        this.dateTour = dateTour;
+    }
+
+    public String getTimeTour() {
+        return timeTour;
+    }
+
+    public void setTimeTour(String timeTour) {
+        this.timeTour = timeTour;
+    }
+
+    public String getDuration() {
+        return duration;
+    }
+
+    public void setDuration(String duration) {
+        this.duration = duration;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public void setDescription(String description) {
+        this.description = description;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
+    public double getLatitude() {
+        return latitude;
+    }
+
+    public void setLatitude(double latitude) {
+        this.latitude = latitude;
+    }
+
+    public double getLongitude() {
+        return longitude;
+    }
+
+    public void setLongitude(double longitude) {
+        this.longitude = longitude;
+    }
+
+    // Getter và Setter cho tourGuideName
+    public String getTourGuideName() {
+        return tourGuideName;
+    }
+
+    public void setTourGuideName(String tourGuideName) {
+        this.tourGuideName = tourGuideName;
+    }
+
+    // Getter và Setter cho tourGuidePhone
+    public String getTourGuidePhone() {
+        return tourGuidePhone;
+    }
+
+    public void setTourGuidePhone(String tourGuidePhone) {
+        this.tourGuidePhone = tourGuidePhone;
+    }
+}

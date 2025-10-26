@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">BTNhom</string>
+    <string name="exploer_the_nworld_with_us">Exploer the\nWorld with us</string>
+
+    <string name="txt_login">Login</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="txt_forgot_pass">Forgot password?</string>
+    <string name="txt_no_account">Don\'t have an account ?</string>
+    <string name="txt_register">Register</string>
+    <string name="upcoming_trip">Upcoming trip</string>
+    <string name="show_this_ticket_to_the_your_guide_before_departure">Show this ticket to the your guide before departure</string>
+    <string name="tour_guide">Tour Guide</string>
+    <string name="time">Time</string>
+    <string name="tip_duration">Tip Duration</string>
+    <string name="total_guest">Total Guest</string>
+    <string name="title">Title</string>
+    <string name="dowload_ticket">Dowload Ticket</string>
+    <string name="add_to_favorites">Thêm vào yêu thích</string>
+
+</resources>
